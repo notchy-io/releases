@@ -2,7 +2,7 @@
 
 **Notchy** is a dynamic-island control panel for your AI coding agents — monitor
 Claude Code and Cursor sessions, approve permissions, and reply right from the
-macOS notch. Learn more at **https://notchy.pages.dev**.
+macOS notch. Learn more at **https://notchy.io**.
 
 This repo hosts the app downloads. The source lives in a private repo during the
 beta; only the built `.dmg` releases are published here.
